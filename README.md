@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/fluxcd">
+    <img src="https://astrona.io/courses/fluxcd/banner.svg" alt="FluxCD: course domains on Astrona" width="100%">
+  </a>
+</p>
+
 # ATP019 — FluxCD
 
 An Astrona **training path**: a course track that groups training series
