@@ -13,7 +13,7 @@ metadata:
     your own computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -55,7 +55,7 @@ spec:
       title: "Fundamentals & GitOps Toolkit Architecture"
       description: "GitOps principles and pull-based delivery, the reconciliation loop, the GitOps Toolkit controllers and the Flux CLI, and bootstrapping Flux into a cluster."
       weight: 10
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS094
           repository: "https://github.com/astrona-io/ATS094"
@@ -66,7 +66,7 @@ spec:
       title: "Source Controller & Repository Management"
       description: "GitRepository, OCIRepository, HelmRepository and Bucket sources, polling, SSH and HTTPS authentication, artifacts and caching."
       weight: 20
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS095
           repository: "https://github.com/astrona-io/ATS095"
@@ -77,7 +77,7 @@ spec:
       title: "Kustomize & Helm Controller Reconciliation"
       description: "Flux Kustomizations and HelmReleases, dependsOn ordering, health checks, drift detection, pruning and automated rollback."
       weight: 25
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS096
           repository: "https://github.com/astrona-io/ATS096"
@@ -88,7 +88,7 @@ spec:
       title: "Secret Management, SOPS & Webhook Receivers"
       description: "Secrets in GitOps with SOPS, Sealed Secrets and External Secrets Operator, SOPS with age and cloud KMS keys, and Receivers for webhook-triggered reconciliation."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS097
           repository: "https://github.com/astrona-io/ATS097"
@@ -99,7 +99,7 @@ spec:
       title: "Image Automation & Progressive Delivery"
       description: "ImageRepository, ImagePolicy and ImageUpdateAutomation for automated Git write-backs, and progressive delivery with Flagger canaries and A/B testing."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS098
           repository: "https://github.com/astrona-io/ATS098"
@@ -110,7 +110,7 @@ spec:
       title: "Multi-Tenancy, Enterprise Operations & Cluster Management"
       description: "Service account impersonation and tenant lockdown, cross-namespace references, Cluster API integration, alerting with Provider and Alert, Prometheus monitoring and disaster recovery."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS099
           repository: "https://github.com/astrona-io/ATS099"
